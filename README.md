@@ -19,6 +19,7 @@ This repo is **not** the place for service-specific implementation details. Thos
 - `docs/ROLES.md` — responsibilities, ownership boundaries, escalation paths
 - `docs/HANDOFFS.md` — how work moves between people and agents
 - `docs/QA_POLICY.md` — validation and acceptance expectations
+- `docs/COMMIT_IDENTITY_POLICY.md` — rules for agent-authored commits, branch pushes, and PR review
 - `docs/adr/` — durable decisions about process and governance
 - `docs/templates/` — reusable templates for issues, PRDs, and implementation plans
 
